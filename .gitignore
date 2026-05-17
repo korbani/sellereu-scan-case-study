@@ -1,0 +1,26 @@
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+*.tmp
+*.bak
+
+# Personal / sensitive
+*-personal.*
+*-private.*
+*-confidential.*
+*-internal-*
+client-*
+
+# Credentials
+.env
+.env.*
+*.key
+*.pem
+*-secret*
+
+# Office temp
+~$*.xlsx
+~$*.docx
+~$*.pptx
